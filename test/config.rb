@@ -3,10 +3,6 @@ AppConfig[:container_management_barcode_length] = {
   :system_default => {
     :min=>14,
     :max=>14
-  },
-  "YCBA-IA" => {
-    :min=>9,
-    :max=>9
   }
 }
 
