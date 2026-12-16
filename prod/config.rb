@@ -6,7 +6,7 @@ AppConfig[:container_management_barcode_length] = {
   },
   "YCBA-IA" => {
     :min=>9,
-    :max=>9
+    :max=>14
   }
 }
 
