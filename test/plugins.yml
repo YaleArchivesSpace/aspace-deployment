@@ -125,5 +125,5 @@ plugins:
     url: https://github.com/YaleArchivesSpace/aspace_sitemap.git
   - name: as-cors
     git: true
-    branch: "base"
-    url: https://github.com/RockefellerArchiveCenter/as-cors.git
+    branch: "appconfig-post-endpoints"
+    url: https://github.com/dts-hosting/as-cors.git
