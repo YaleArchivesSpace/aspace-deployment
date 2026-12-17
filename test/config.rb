@@ -452,10 +452,9 @@ AppConfig[:aspace_sitemap_default_base_url] = "https://yalearchivesspace.github.
 
 # To test/support as-cors plugin
 AppConfig[:cors_allow_origin] = 'https://aeon-test.library.yale.edu'
-AppConfig[:cors_endpoints] = [
-  '/users/:id/login',
-  '/repositories/:repo_id/search',
-  '/plugins/yale_as_requests/search',
+AppConfig[:cors_post_endpoints] = [
+    "/users/:username/login",
+    "/logout"
 ]
 
 # Allow creating missing enums in batch imports to be configurable
